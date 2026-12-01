@@ -1,0 +1,21 @@
+//=================================================================
+//
+// Microsoft Windows
+// Copyright (c) 2017 Microsoft Corporation. All rights reserved.
+//
+// Resource table
+// 
+//=================================================================
+
+#include <windows.h>
+#include <ntverp.h>
+
+#define VER_FILETYPE                VFT_APP
+#define VER_FILESUBTYPE             VFT2_UNKNOWN
+#define VER_FILEDESCRIPTION_STR     "Kernel Transaction Management Utility"
+#define VER_INTERNALNAME_STR        "ktmutil.exe"
+#define VER_ORIGINALFILENAME_STR    "ktmutil.exe"
+
+#include "common.ver"
+
+#include "msg.rc"

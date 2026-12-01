@@ -1,0 +1,33 @@
+TARGETNAME=ktmutil
+TARGETPATH=obj
+TARGETTYPE=PROGRAM
+USE_MSVCRT=1
+UMTYPE=console
+UMENTRY=wmain
+EXPECTED_WINVER=10.00
+
+LINKENTRY=wmainCRTStartup
+
+SOURCES=force.c \
+        list.c \
+		main.c \
+		msg.mc \
+		resolve.c \
+		resource.rc \
+		tm.c \
+		transact.c \
+		utility.c
+
+TARGETLIBS=$(SDK_LIB_PATH)\advapi32.lib \
+           $(SDK_LIB_PATH)\kernel32.lib \
+           $(SDK_LIB_PATH)\msvcrt_enforcement.lib \
+           $(SDK_LIB_PATH)\ntdll.lib \
+           $(SDK_LIB_PATH)\ktmw32.lib \
+           $(SDK_LIB_PATH)\mincore.lib
+
+# Fusionized
+SXS_MANIFEST_RESOURCE_ID=1
+SXS_APPLICATION_MANIFEST=KTMUtil.Manifest
+SXS_ASSEMBLY_NAME=Microsoft.Windows.Filesystem.Ktmutil
+SXS_NO_BINPLACE=1
+SXS_MANIFEST_IN_RESOURCES=1
