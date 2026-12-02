@@ -1,0 +1,13 @@
+TARGETNAME=c_GSM7
+TARGETPATH=obj
+TARGETTYPE=DYNLINK
+DLLDEF=c_GSM7.def
+USE_MSVCRT=1
+UMTYPE=windows
+EXPECTED_WINVER=10.00
+
+SOURCES=c_gsm7.c \
+        c_gsm7.rc
+
+TARGETLIBS=$(SDK_LIB_PATH)\mincore.lib \
+           $(SDK_LIB_PATH)\ntdll.lib

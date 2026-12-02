@@ -1,0 +1,4 @@
+LIBRARY c_gsm7.dll
+EXPORTS
+    NlsDllCodePageTranslation 
+
