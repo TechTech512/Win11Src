@@ -1,0 +1,27 @@
+//=================================================================
+//
+// Microsoft Windows
+// Copyright (c) 2006 Microsoft Corporation. All rights reserved.
+//
+// Resource table
+// 
+//=================================================================
+
+#include <windows.h>
+#include <ntverp.h>
+
+#define VER_FILETYPE                VFT_DLL
+#define VER_FILESUBTYPE             VFT2_UNKNOWN
+#define VER_FILEDESCRIPTION_STR     "Uniscribe Unicode script processor"
+#define VER_INTERNALNAME_STR        "USP10.DLL"
+#define VER_ORIGINALFILENAME_STR    "USP10.DLL"
+
+#include "common.ver"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Shim In A Module Database
+//
+
+SIAMMAIN SIAMDB DISCARDABLE "siammain.sdb"
+SIAMSPL  SIAMDB DISCARDABLE "siamspl.sdb"
