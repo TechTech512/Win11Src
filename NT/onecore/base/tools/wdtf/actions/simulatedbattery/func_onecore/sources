@@ -1,0 +1,18 @@
+TARGETNAME=simbatt
+TARGETPATH=obj
+TARGETTYPE=DRIVER
+
+BUFFER_OVERFLOW_CHECKS=0
+
+KMDF_VERSION_MAJOR=1
+KMDF_VERSION_MINOR=15
+
+NT_SIGNCODE=1
+
+SOURCES=miniclass.c \
+        wdf.c \
+		simbatt.rc
+
+TARGETLIBS=$(DDK_LIB_PATH)\BufferOverflowFastFailK.lib \
+           $(DDK_LIB_PATH)\wmilib.lib \
+           $(DDK_LIB_PATH)\battc.lib
