@@ -1,0 +1,23 @@
+TARGETNAME=wsock32
+TARGETPATH=obj
+TARGETTYPE=DYNLINK
+UMTYPE=console
+EXPECTED_WINVER=10.00
+
+C_DEFINES=-DUNICODE -D_UNICODE
+USE_MSVCRT=1
+NTPROFILEINPUT=yes
+SYNCHRONIZE_DRAIN=1
+
+TARGETLIBS=\
+    $(SDK_LIB_PATH)\kernel32.lib
+
+LINKLIBS=\
+    $(SDK_LIB_PATH)\mswsock.lib \
+    $(SDK_LIB_PATH)\ws2_32.lib
+
+SOURCES=\
+    nlstxt.mc \
+    sockopt.c \
+    winsock.rc
+
