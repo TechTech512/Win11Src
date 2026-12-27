@@ -1,0 +1,11 @@
+TARGETNAME=tcpcmd
+TARGETPATH=$(NET_LIB_DEST)
+TARGETTYPE=LIBRARY
+
+SOURCES=common.c \
+        common.mc \
+        conn.c \
+		glob.c \
+		lua.c \
+		stub.c \
+		udp.c
